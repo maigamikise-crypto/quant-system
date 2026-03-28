@@ -1,0 +1,22 @@
+# 数据库配置
+database:
+  host: localhost
+  port: 5432
+  name: quant
+  user: postgres
+  password: your_password
+
+# Tushare配置
+tushare:
+  token: your_tushare_token
+
+# Redis配置
+redis:
+  host: localhost
+  port: 6379
+  db: 0
+  password: null
+
+# 调度配置
+schedule:
+  daily_update: "18:00"

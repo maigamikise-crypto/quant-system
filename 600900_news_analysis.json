@@ -1,0 +1,75 @@
+{
+  "stock_code": "600900",
+  "stock_name": "长江电力",
+  "sector": "电力",
+  "analysis_date": "2026-03-11",
+  "geopolitical_impact": {
+    "has_conflict": false,
+    "conflict_type": "",
+    "impact_level": "low",
+    "impact_description": "",
+    "sector_impact": {},
+    "stock_specific_impact": "",
+    "recommendation": ""
+  },
+  "policy_impact": {
+    "monetary_policy": "",
+    "fiscal_policy": "",
+    "industry_policy": "",
+    "policy_sentiment": "neutral",
+    "key_policies": [],
+    "impact_description": "近期政策环境平稳，无重大政策变化"
+  },
+  "company_events": {
+    "earnings": [],
+    "dividend": [],
+    "contracts": [],
+    "sentiment": "neutral",
+    "summary": "近期公司运营平稳，无重大事件"
+  },
+  "news_data": {
+    "company_news_count": 10,
+    "sector_news_count": 0,
+    "macro_news_count": 0,
+    "recent_headlines": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "war_impact_analysis": {
+    "conflict_name": "中东局势紧张",
+    "time_period": "2024年至今",
+    "market_impact": {
+      "a_share": "中东局势紧张导致全球避险情绪升温，A股市场波动加大，石油、黄金等板块受益",
+      "us_market": "美股受能源价格影响，通胀预期升温可能推迟降息",
+      "commodities": "油价上涨，黄金避险需求增加"
+    },
+    "sector_impacts": {
+      "受益板块": [
+        "石油",
+        "黄金",
+        "军工",
+        "煤炭",
+        "电力"
+      ],
+      "受损板块": [
+        "航空",
+        "航运",
+        "出口",
+        "科技"
+      ],
+      "避险板块": [
+        "医药",
+        "消费",
+        "公用事业"
+      ]
+    },
+    "duration_estimate": "短期影响（1-3个月）取决于战争规模，若升级为区域战争，影响可能延长至半年以上",
+    "investment_strategy": "增加防御性配置，关注能源替代主题，规避高风险出口企业"
+  },
+  "overall_summary": "近期公司运营平稳，无重大事件",
+  "non_technical_factors": []
+}

@@ -1,0 +1,247 @@
+{
+  "stock_code": "600900",
+  "stock_name": "长江电力",
+  "analysis_date": "2026-03-11",
+  "technical": {
+    "trend": {
+      "current_price": 27.15,
+      "price_5d_ago": 27.09,
+      "price_20d_ago": 25.79,
+      "price_60d_ago": 27.86,
+      "ma5": 27.13,
+      "ma10": 26.72,
+      "ma20": 26.45,
+      "ma60": 26.81,
+      "ma120": 27.31,
+      "ma250": null,
+      "long_term": "DOWN"
+    },
+    "macd": {
+      "dif": 0.181,
+      "dea": 0.035,
+      "macd": 0.293,
+      "golden_cross": false,
+      "death_cross": false,
+      "above_zero": true
+    },
+    "rsi": {
+      "rsi14": 72.07,
+      "level": "OVERBOUGHT"
+    },
+    "bollinger": {
+      "upper": 27.4,
+      "mid": 26.45,
+      "lower": 25.5,
+      "position": "MIDDLE"
+    },
+    "volume": {
+      "recent_avg_volume": 1446551.0,
+      "avg_volume_60d": 1073966.0,
+      "volume_ratio": 1.35,
+      "turnover_rate": 0.49
+    },
+    "support_resistance": {
+      "recent_20_high": 27.63,
+      "recent_20_low": 25.7,
+      "recent_60_high": 28.03,
+      "recent_60_low": 25.17,
+      "year_high": null,
+      "year_low": null
+    }
+  },
+  "technical_score": {
+    "total_score": 65,
+    "max_score": 100,
+    "rating": "中性偏多 - 技术面尚可",
+    "component_scores": {
+      "trend": 15,
+      "ma_alignment": 15,
+      "macd": 15,
+      "rsi": 5,
+      "volume": 15
+    },
+    "breakdown": {
+      "trend": "15/30 (趋势评分)",
+      "ma_alignment": "15/20 (均线排列)",
+      "macd": "15/20 (MACD)",
+      "rsi": "5/15 (RSI)",
+      "volume": "15/15 (量能配合)"
+    }
+  },
+  "kline_patterns": {
+    "patterns": [],
+    "trend_status": "上升趋势",
+    "near_high": -1.74,
+    "near_low": 5.64
+  },
+  "performance": {
+    "stock": {
+      "5d_return": 0.22,
+      "20d_return": 5.27,
+      "60d_return": -2.55
+    }
+  },
+  "price_movement_analysis": {
+    "price_change": {
+      "5d": 0.22,
+      "20d": 5.27,
+      "60d": -2.55,
+      "trend_direction": "上涨",
+      "current_price": 27.15
+    },
+    "technical_factors": [
+      {
+        "factor": "短期均线支撑",
+        "impact": "positive",
+        "description": "股价在MA5(27.13)上方，短期有支撑",
+        "strength": "medium"
+      },
+      {
+        "factor": "MACD零轴上方",
+        "impact": "positive",
+        "description": "MACD在零轴上方运行，中期趋势向好",
+        "strength": "medium"
+      },
+      {
+        "factor": "RSI超买",
+        "impact": "negative",
+        "description": "RSI(72.1)超买，短期回调压力较大",
+        "strength": "medium"
+      },
+      {
+        "factor": "突破布林上轨",
+        "impact": "positive",
+        "description": "股价突破布林带上轨，强势特征明显",
+        "strength": "medium"
+      }
+    ],
+    "fund_flow_factors": [],
+    "sector_factors": [],
+    "market_factors": [],
+    "summary": "近期上涨5.3%主要受短期均线支撑, MACD零轴上方, 突破布林上轨等因素驱动，技术形态改善"
+  },
+  "sustainability": {
+    "overall_rating": "positive",
+    "score": 60,
+    "short_term": {
+      "duration": "1-4周",
+      "probability": 40,
+      "trend": "可能调整",
+      "factors": [
+        "RSI超买，短期回调风险较大",
+        "MACD红柱放大，短期动能向上"
+      ]
+    },
+    "medium_term": {
+      "duration": "1-3个月",
+      "probability": 50,
+      "trend": "震荡为主",
+      "factors": []
+    },
+    "long_term": {
+      "duration": "6个月以上",
+      "probability": 55,
+      "trend": "中性",
+      "factors": [
+        "股价处于合理区间，长期可正常配置"
+      ]
+    },
+    "risks": [
+      "暂无重大风险因素"
+    ],
+    "recommendation": "趋势尚可但需观察，建议持有并关注关键支撑位"
+  },
+  "operation_strategy": {
+    "current_assessment": "上涨动能充足，可持续性较好",
+    "short_term_strategy": "逢高减仓，降低短期风险",
+    "medium_term_strategy": "中期方向不明，保持灵活仓位",
+    "key_levels": {
+      "support": [],
+      "resistance": []
+    },
+    "position_suggestions": [
+      "当前浮亏6.7%，若趋势向好可补仓摊薄成本"
+    ]
+  },
+  "news_analysis": {
+    "stock_code": "600900",
+    "stock_name": "长江电力",
+    "sector": "电力",
+    "analysis_date": "2026-03-11",
+    "geopolitical_impact": {
+      "has_conflict": false,
+      "conflict_type": "",
+      "impact_level": "low",
+      "impact_description": "",
+      "sector_impact": {},
+      "stock_specific_impact": "",
+      "recommendation": ""
+    },
+    "policy_impact": {
+      "monetary_policy": "",
+      "fiscal_policy": "",
+      "industry_policy": "",
+      "policy_sentiment": "neutral",
+      "key_policies": [],
+      "impact_description": "近期政策环境平稳，无重大政策变化"
+    },
+    "company_events": {
+      "earnings": [],
+      "dividend": [],
+      "contracts": [],
+      "sentiment": "neutral",
+      "summary": "近期公司运营平稳，无重大事件"
+    },
+    "news_data": {
+      "company_news_count": 10,
+      "sector_news_count": 0,
+      "macro_news_count": 0,
+      "recent_headlines": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "war_impact_analysis": {
+      "conflict_name": "中东局势紧张",
+      "time_period": "2024年至今",
+      "market_impact": {
+        "a_share": "中东局势紧张导致全球避险情绪升温，A股市场波动加大，石油、黄金等板块受益",
+        "us_market": "美股受能源价格影响，通胀预期升温可能推迟降息",
+        "commodities": "油价上涨，黄金避险需求增加"
+      },
+      "sector_impacts": {
+        "受益板块": [
+          "石油",
+          "黄金",
+          "军工",
+          "煤炭",
+          "电力"
+        ],
+        "受损板块": [
+          "航空",
+          "航运",
+          "出口",
+          "科技"
+        ],
+        "避险板块": [
+          "医药",
+          "消费",
+          "公用事业"
+        ]
+      },
+      "duration_estimate": "短期影响（1-3个月）取决于战争规模，若升级为区域战争，影响可能延长至半年以上",
+      "investment_strategy": "增加防御性配置，关注能源替代主题，规避高风险出口企业"
+    },
+    "overall_summary": "近期公司运营平稳，无重大事件",
+    "non_technical_factors": []
+  },
+  "data_summary": {
+    "total_days": 218,
+    "latest_price": 27.15,
+    "latest_volume": 1192857,
+    "latest_date": "2026-03-10"
+  }
+}

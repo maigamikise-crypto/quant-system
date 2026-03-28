@@ -1,0 +1,60 @@
+{
+  "stock_code": "000429",
+  "stock_name": "粤高速A",
+  "analysis_date": "2026-03-11",
+  "total_score": 66.2,
+  "rating": "中性偏多",
+  "fundamentals": {
+    "financial_health": {
+      "score": 70
+    },
+    "growth": {
+      "score": 70
+    },
+    "profitability": {
+      "score": 70
+    },
+    "valuation": {}
+  },
+  "technical": {
+    "trend": {
+      "direction": "up"
+    },
+    "momentum": {
+      "rsi": 60.5442176870748,
+      "macd": 0.11646646658504523
+    },
+    "volatility": {},
+    "support_resistance": {},
+    "score": 75
+  },
+  "valuation": {
+    "pe_analysis": {},
+    "pb_analysis": {},
+    "dividend_yield": {
+      "current": null
+    },
+    "score": 50
+  },
+  "data_summary": {
+    "latest_price": 12.61,
+    "technical_indicators": {
+      "MA5": 12.370000000000001,
+      "MA10": 12.264,
+      "MA20": 12.229,
+      "MA60": 11.995333333333331,
+      "MA120": 11.855333333333332,
+      "MA250": 12.4688,
+      "MACD": 0.11646646658504523,
+      "MACD_Signal": 0.08539940691858085,
+      "MACD_Histogram": 0.031067059666464378,
+      "RSI14": 60.5442176870748,
+      "Bollinger_Upper": 12.564850844086678,
+      "Bollinger_Lower": 11.89314915591332,
+      "Bollinger_Mid": 12.229,
+      "Volume_MA5": 63068.8,
+      "Volume_MA60": 78119.63333333333,
+      "trend": "up"
+    }
+  }
+}

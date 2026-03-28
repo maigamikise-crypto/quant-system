@@ -1,0 +1,60 @@
+{
+  "stock_code": "601816",
+  "stock_name": "京沪高铁",
+  "analysis_date": "2026-03-11",
+  "total_score": 67.5,
+  "rating": "中性偏多",
+  "fundamentals": {
+    "financial_health": {
+      "score": 70
+    },
+    "growth": {
+      "score": 70
+    },
+    "profitability": {
+      "score": 70
+    },
+    "valuation": {}
+  },
+  "technical": {
+    "trend": {
+      "direction": "neutral"
+    },
+    "momentum": {
+      "rsi": 55.55555555555561,
+      "macd": 0.018463584358171303
+    },
+    "volatility": {},
+    "support_resistance": {},
+    "score": 80
+  },
+  "valuation": {
+    "pe_analysis": {},
+    "pb_analysis": {},
+    "dividend_yield": {
+      "current": null
+    },
+    "score": 50
+  },
+  "data_summary": {
+    "latest_price": 5.08,
+    "technical_indicators": {
+      "MA5": 5.048,
+      "MA10": 5.022,
+      "MA20": 4.9915,
+      "MA60": 5.043666666666667,
+      "MA120": 5.112416666666666,
+      "MA250": 5.3358,
+      "MACD": 0.018463584358171303,
+      "MACD_Signal": 0.002152164607691006,
+      "MACD_Histogram": 0.016311419750480297,
+      "RSI14": 55.55555555555561,
+      "Bollinger_Upper": 5.117202237973664,
+      "Bollinger_Lower": 4.865797762026337,
+      "Bollinger_Mid": 4.9915,
+      "Volume_MA5": 1395169.6,
+      "Volume_MA60": 1659155.7666666666,
+      "trend": "neutral"
+    }
+  }
+}
